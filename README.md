@@ -55,19 +55,12 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Kihoro-code&theme=dark&no-frame=true&margin-w=8" alt="trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kihoro-code&theme=github-gradient&hide_border=true&area=true&radius=16" alt="contribution activity graph" />
 </p>
 
-![](https://github-readme-stats.vercel.app/api?username=Kihoro-code&theme=dark&hide_border=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Kihoro-code&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Kihoro-code&theme=dark&hide_border=false&count_private=true&layout=compact)
-
-## 🐍 Contribution Snake
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kihoro-code/Kihoro-code/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kihoro-code/Kihoro-code/output/github-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/Kihoro-code/Kihoro-code/output/github-snake.svg" />
-</picture>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Kihoro-code&theme=dark&hide_border=false" alt="streak stats" />
+</p>
 
 ---
 <p align="center">⚡ Profile generated with ❤️ by Kihoro</p>
